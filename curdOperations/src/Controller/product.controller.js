@@ -28,7 +28,6 @@ const createProduct = async (req, res, next) => {
   }
 };
 
-
 // Multiple product insertion
 const createBulkProducts = async (req, res, next) => {
   try {
@@ -54,7 +53,6 @@ const createBulkProducts = async (req, res, next) => {
     next(error);
   }
 };
-
 
 // Get all products
 const getAllProducts = async (req, res, next) => {
@@ -279,7 +277,6 @@ const getProduct = async (req, res, next) => {
   }
 };
 
-
 // Update a single product
 const updateProduct = async (req, res, next) => {
   try {
@@ -329,7 +326,6 @@ const updateProduct = async (req, res, next) => {
     next(error);
   }
 };
-
 
 // Delete a product
 const deleteProduct = async (req, res, next) => {

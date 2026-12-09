@@ -1,10 +1,10 @@
 function productValidate(req, res, next) {
-    if (!req.body || typeof req.body !== "object" || Array.isArray(req.body)) {
-  return res.status(400).json({
-    success: false,
-    message: "Valid request body is required",
-  });
-}
+  if (!req.body || typeof req.body !== "object" || Array.isArray(req.body)) {
+    return res.status(400).json({
+      success: false,
+      message: "Valid request body is required",
+    });
+  }
   const { productName, category, price, quantity, brand } = req.body;
   if (
     typeof productName !== "string" ||
@@ -32,11 +32,10 @@ function productValidate(req, res, next) {
     });
   }
 
- 
   next();
 }
 
-//bulk insertion validation 
+//bulk insertion validation
 function bulkProductValidate(req, res, next) {
   if (!Array.isArray(req.body) || req.body.length === 0) {
     return res.status(400).json({

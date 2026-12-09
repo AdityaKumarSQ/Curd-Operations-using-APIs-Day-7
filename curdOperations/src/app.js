@@ -6,11 +6,12 @@ const connectDB = require("./config/db");
 const morgan = require("morgan");
 const productRouter = require("./routes/product.route");
 const errorHandler = require("./middleware/errorHandlers");
-
+const logger =require("./middleware/logger");
 const app = express();
 
 // Middleware
 app.use(morgan("dev"));
+app.use(logger);
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
